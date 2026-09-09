@@ -6,7 +6,7 @@ import {
   FiUsers,
   FiArrowUpRight,
 } from "react-icons/fi";
-import WhyChooseImg from "../../assets/Images/whyChoose.jpg"
+import WhyChooseImg from "../../assets/Images/Aparnapandey3.png"
 
 function WhyChoose() {
   const reasons = [

@@ -1,5 +1,6 @@
 import React from "react";
 import { FiArrowRight, FiPhone, FiCheck } from "react-icons/fi";
+import AparnaImage from "../../assets/Images/AparnaPanday.png"
 
 function Hero() {
   return (
@@ -125,7 +126,7 @@ function Hero() {
             <div className="relative mx-auto w-[85%] overflow-hidden rounded-[2rem] border-8 border-white bg-slate-100 shadow-2xl shadow-slate-900/10 sm:w-[75%] lg:w-[82%]">
 
               <img
-                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85"
+                src={AparnaImage}
                 alt="Professional Doctor"
                 className="h-[500px] w-full object-cover object-top sm:h-[600px]"
               />

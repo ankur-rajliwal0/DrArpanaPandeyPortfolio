@@ -4,6 +4,7 @@ import {
   FiCheckCircle,
   FiBookOpen,
 } from "react-icons/fi";
+import AparnaImage from "../../assets/Images/AparnaPandey2.png";
 
 function About() {
   const education = [
@@ -46,7 +47,7 @@ function About() {
             {/* Image */}
             <div className="relative overflow-hidden rounded-[2rem] bg-white shadow-2xl shadow-slate-900/10">
               <img
-                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85"
+                src={AparnaImage}
                 alt="Dr. Arpana Pandey"
                 className="h-[520px] w-full object-cover object-top sm:h-[620px]"
               />
